@@ -6,8 +6,6 @@ Open the `game.js` and you can see a lot of Code
 
 As you can see, the Commands with a "!" you can change the command whoever you like.
 
-**Pay attention the Spaces in `!kategorie`, `!guess` and `!cooldown` must be retained.**
-
 # Messages
 
 ![Screenshot 2024-02-11 170200](https://github.com/paddi0010/HangmanGame_TwitchChat/assets/105525732/506ff7f4-4936-4385-bd3f-6f5422cbf966)
