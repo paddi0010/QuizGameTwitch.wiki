@@ -1,6 +1,6 @@
 # Variablen
 
-Wenn Du die Datei „config.json“ im Ordner „data“ öffnest, kannst du drei Variablen sehen:
+Wenn Du die Datei ``„config.json“`` im Ordner ``„data“`` öffnest, kannst du drei Variablen sehen:
 
 - channels – Dies ist der Kanal, mit dem Du den Bot verbinden möchtest.
 
