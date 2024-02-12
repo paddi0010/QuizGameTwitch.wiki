@@ -18,7 +18,7 @@ Doppelklicke auf `start_bot.bat` und Du kannst ein Terminalfenster mit Informati
 
 - Wenn Du die Meldung `Der Befehl „node“ ist entweder falsch geschrieben oder konnte nicht gefunden werden“` erhälts, überprüfe, ob Du NodeJs korrekt installiert hast.
 
-- Wenn die Meldung „Anmeldeauthentifizierung fehlgeschlagen“ angezeigt wird, überprüfe Deine Infos in der Datei /secret_data/config.json.
+- Wenn die Meldung „Anmeldeauthentifizierung fehlgeschlagen“ angezeigt wird, überprüfe Deine Infos in der Datei /data/config.json.
 
 
 
