@@ -1,6 +1,6 @@
 # Varibales
 
-If you open the `config.json` File in the `secret_data` Folder, you can see 3 Variables:
+If you open the `config.json` File in the `data` Folder, you can see 3 Variables:
 
 - channels - This is the Channel you wish to connect the Bot.
 
