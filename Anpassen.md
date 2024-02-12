@@ -8,7 +8,7 @@ Du kannst auch die einzelnen Commands mit einen "!" sehen, diese kannst du ände
 
 # Nachrichten
 
-![Screenshot 2024-02-11 173645mhjnjj](https://github.com/paddi0010/HangmanGame_TwitchChat/assets/105525732/98b8397c-4f0b-40e4-9969-732b1dbdbff8)
+![2](https://github.com/paddi0010/QuizGameTwitch/assets/105525732/1bf8fb28-6eab-4a9e-baf9-435ce3f83681)
 
 Suche nach der Funktion (grün markiert)
 
