@@ -14,6 +14,5 @@ Suche nach der Funktion (grün markiert)
 
 und du siehst, wie im Bild zu sehen, die einzelnen Nachrichten, diese kannst du ändern wie du möchtest.
 
-![Screenshot 2024-02-11 173940](https://github.com/paddi0010/HangmanGame_TwitchChat/assets/105525732/ca482e7b-2b1e-48b1-b2c2-e0ab90e6471f)
-
+![3](https://github.com/paddi0010/QuizGameTwitch/assets/105525732/99ab2dd7-cbbf-40fe-a26b-310fc7e85280)
 
