@@ -14,5 +14,4 @@ Suche nach der Funktion (grün markiert)
 
 und du siehst, wie im Bild zu sehen, die einzelnen Nachrichten, diese kannst du ändern wie du möchtest.
 
-![3](https://github.com/paddi0010/QuizGameTwitch/assets/105525732/99ab2dd7-cbbf-40fe-a26b-310fc7e85280)
-
+![3](https://github.com/paddi0010/QuizGameTwitch/assets/105525732/1db5f338-e333-46fa-83d7-7f285931ee8c)
