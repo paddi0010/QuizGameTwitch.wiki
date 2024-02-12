@@ -5,7 +5,7 @@ Welcome to the HangmanGame_TwitchChat wiki!
 ## DE
 [Wie man anfängt](https://github.com/paddi0010/QuizGameTwitch/wiki/Wie-man-anf%C3%A4ngt)
 
-[Anpassen](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Anpassen)
+[Anpassen](https://github.com/paddi0010/QuizGameTwitch/wiki/Anpassen)
 
 
 ## EN
