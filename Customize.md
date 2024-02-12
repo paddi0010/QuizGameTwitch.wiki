@@ -1,6 +1,6 @@
 # Commands
 
-Open the `game.js` and you can see a lot of Code
+Open the `game.js` and you can see a little bit of Code
 
 ![1](https://github.com/paddi0010/QuizGameTwitch/assets/105525732/c0e7bb23-dff6-4d0d-b949-7d12109859f5)
 
