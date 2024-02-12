@@ -2,7 +2,7 @@
 
 Öffne die `game.js` und du siehst dann einige Zeilen Code.
 
-![Screenshot 2024-02-11 165531](https://github.com/paddi0010/HangmanGame_TwitchChat/assets/105525732/4491e523-2252-4fc4-b830-1aab6d5144bb)
+![1](https://github.com/paddi0010/QuizGameTwitch/assets/105525732/9ff914d9-843d-4f82-840a-6f0dce7fa97e)
 
 Du kannst auch die einzelnen Commands mit einen "!" sehen, diese kannst du ändern wie du möchtest.
 
