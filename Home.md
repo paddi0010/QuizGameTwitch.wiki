@@ -12,7 +12,7 @@ Welcome to the HangmanGame_TwitchChat wiki!
 
 [How to Start](https://github.com/paddi0010/QuizGameTwitch/wiki/How-to-start)
 
-[Customize](https://github.com/paddi0010/HangmanGame_TwitchChat/wiki/Customize)
+[Customize](https://github.com/paddi0010/QuizGameTwitch/wiki/Customize)
 
 
 
